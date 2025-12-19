@@ -1,0 +1,17 @@
+Session:,"2025 ODD SEMESTER"
+Course:,"CS102-Data Structure"
+Faculty:,Pallavi
+total,7
+start,0000-00-00
+end,2025-12-15
+slno,roll_no,name,0000-00-00,2025-12-06,2025-12-07,2025-12-08,2025-12-09,2025-12-12,2025-12-15,attended,percent
+1,R001,"Kavita Chandola",P,P,P,P,P,P,P,7,100
+2,R006,"Rohit Kumar",P,P,P,P,P,P,P,7,100
+3,R009,"Rahul Negi",A,P,P,P,P,P,P,6,85.71
+4,R011,"Vikram Joshi",P,P,P,P,A,P,P,6,85.71
+5,R012,"Tanya Das",A,P,A,P,A,A,A,2,28.57
+6,R014,"Sneha Tiwari",A,P,P,A,P,P,P,5,71.43
+7,R015,"Abhay Nair",A,P,A,A,A,A,A,1,14.29
+8,R017,"Vishal Chandola",P,P,P,A,P,A,P,5,71.43
+9,R020,"Ritika Sharma",A,P,A,A,A,A,P,2,28.57
+10,RO22,"Ankita Pandey",P,P,P,A,P,A,P,5,71.43
